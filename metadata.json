@@ -1,0 +1,6 @@
+{
+  "name": "Good kids PDF Viewer",
+  "description": "Clean, lightweight offline native Android PDF reader using Storage Access Framework and PdfRenderer with zero storage permissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

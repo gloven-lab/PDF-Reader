@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Good kids PDF Viewer</string>
+
+    <!-- Library / Home Screen -->
+    <string name="library_title">Good kids PDF</string>
+    <string name="library_subtitle">Offline, gentle &amp; safe reading</string>
+    <string name="open_pdf">Open PDF</string>
+    <string name="recent_documents">Recent PDFs</string>
+    <string name="empty_library_title">No PDFs opened yet</string>
+    <string name="empty_library_message">Tap Open PDF below to pick a storybook, worksheet, or document from your device.</string>
+    <string name="empty_library_illustration_desc">Colorful stacked storybooks with a bookmark and magnifying glass</string>
+    <string name="pages_count_format">%1$d pages</string>
+    <string name="resume_page_format">Page %1$d of %2$d</string>
+    <string name="bookmarks_count_format">%1$d saved</string>
+    <string name="remove_recent">Remove from recents</string>
+    <string name="open_privacy">Privacy &amp; Safety</string>
+    <string name="toggle_reader_theme">Toggle dark or light reader background</string>
+    <string name="file_unavailable_error">This PDF could not be opened. It may have been moved or permission expired.</string>
+
+    <!-- Reader Screen -->
+    <string name="back_to_library">Back to library</string>
+    <string name="page_indicator_format">Page %1$d / %2$d</string>
+    <string name="previous_page">Previous page</string>
+    <string name="next_page">Next page</string>
+    <string name="bookmark_add">Save bookmark</string>
+    <string name="bookmark_remove">Remove bookmark</string>
+    <string name="bookmarks_sheet_title">Saved Bookmarks</string>
+    <string name="no_bookmarks_yet">No bookmarks saved for this PDF yet. Tap the bookmark icon on any page to save it.</string>
+    <string name="bookmark_page_label">Page %1$d</string>
+    <string name="jump_to_page_title">Jump to Page</string>
+    <string name="jump_to_page_hint">Enter page (1–%1$d)</string>
+    <string name="go">Go</string>
+    <string name="cancel">Cancel</string>
+    <string name="zoom_in">Zoom in</string>
+    <string name="zoom_out">Zoom out</string>
+    <string name="zoom_reset">Reset zoom</string>
+    <string name="zoom_percent_format">%1$d%%</string>
+    <string name="reader_bg_light">Light paper background</string>
+    <string name="reader_bg_dark">Dark night background</string>
+    <string name="pdf_page_desc">PDF page %1$d</string>
+    <string name="loading_pdf">Opening PDF…</string>
+    <string name="pdf_error_title">Could not open PDF</string>
+    <string name="pdf_error_body">Please choose a valid, unencrypted PDF file using the system file picker.</string>
+    <string name="pick_another_pdf">Pick another PDF</string>
+
+    <!-- Privacy Screen -->
+    <string name="privacy_title">Offline Privacy</string>
+    <string name="privacy_hero_title">100% Private &amp; Offline</string>
+    <string name="privacy_hero_subtitle">Good kids PDF Viewer is built to keep children and families safe with zero tracking and zero storage permissions.</string>
+    <string name="privacy_card_offline_title">No Internet Access</string>
+    <string name="privacy_card_offline_body">This app does not request the INTERNET permission. Nothing leaves your device—no ads, no analytics, no cloud uploads.</string>
+    <string name="privacy_card_saf_title">Zero Storage Permissions</string>
+    <string name="privacy_card_saf_body">Uses Android\'s official Storage Access Framework file picker. The app can only read the exact PDF files you select.</string>
+    <string name="privacy_card_datastore_title">Local DataStore Only</string>
+    <string name="privacy_card_datastore_body">Recent file shortcuts, dark/light reader mode, and saved page bookmarks are stored strictly inside private on-device DataStore.</string>
+    <string name="clear_local_data">Clear Recent History &amp; Bookmarks</string>
+    <string name="clear_local_data_confirm_title">Clear all local history?</string>
+    <string name="clear_local_data_confirm_body">This removes your recent PDF list and saved page bookmarks from this device. Your actual PDF files are never deleted.</string>
+    <string name="clear">Clear</string>
+    <string name="local_data_cleared">Recent history and bookmarks cleared.</string>
+</resources>
